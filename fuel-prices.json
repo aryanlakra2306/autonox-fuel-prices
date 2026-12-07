@@ -1,10 +1,10 @@
 {
   "version": 1,
   "source": "Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum and Natural Gas, Government of India",
-  "sourceURL": "https://ppac.gov.in/uploads/page-images/1796367329_PP_9_a_DailyPriceMSHSD_Metro_04.12.2026.pdf",
+  "sourceURL": "https://ppac.gov.in/uploads/page-images/1796622569_PP_9_a_DailyPriceMSHSD_Metro_07.12.2026.pdf",
   "unit": "INR per litre",
-  "effectiveDate": "2026-12-04",
-  "fetchedAt": "2026-12-06T09:03:09+00:00",
+  "effectiveDate": "2026-12-07",
+  "fetchedAt": "2026-12-07T10:03:58+00:00",
   "cities": {
     "Delhi": {
       "petrol": 102.12,
